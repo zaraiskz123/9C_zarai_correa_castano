@@ -1,0 +1,13 @@
+#code created by zarai correa
+#9C 5 sep 2025
+#naming 
+
+age = 14
+user_name = "zarai"
+first_and_last_name = "zarai katalina correa castaño"
+counter = 0
+counter += 1 
+print(counter)
+greeting = "hello, "
+message = greeting + user_name
+print(message)
